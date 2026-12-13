@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notequill — Support</title>
+  <meta name="description" content="Support for Notequill: where notes are stored, backups, importing Markdown, attachments, search, and how to report a bug.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <img class="logo" src="icon.png" alt="" width="44" height="44">
+      <div class="brand">NOTEQUILL<small>Local-first notes for macOS</small></div>
+      <nav class="top">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <h1>Support</h1>
+    <p class="lead">
+      Need help with Notequill? Start with the questions below, or email us.
+    </p>
+
+    <div class="card">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:zmy12006@163.com">zmy12006@163.com</a></p>
+      <p class="meta">We usually reply within two business days. Include your
+      macOS version, whether your Mac is Apple silicon or Intel, and a short
+      description of the issue.</p>
+    </div>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>Which Macs are supported?</h3>
+    <p>Notequill runs on macOS 12 (Monterey) or later, on both Apple silicon
+    and Intel Macs.</p>
+
+    <h3>Do I need an account or a subscription?</h3>
+    <p>No. There is no sign-up, no subscription, and no Notequill account. The
+    app works without a connection.</p>
+
+    <h3>Where are my notes stored?</h3>
+    <p>Notes, folders, images, and attachments are stored in a single SQLite
+    database named <code>note_taker.sqlite</code> inside the app’s macOS
+    sandbox, in its Application Support folder. The app does not upload this
+    database anywhere.</p>
+
+    <h3>How do I back up my notes?</h3>
+    <p>Open the avatar menu in the bottom-left corner and choose
+    <strong>Export</strong>. Notequill writes one backup file containing your
+    notes, folders, and attachments. Keep that file somewhere safe, such as an
+    external drive or your own backup service.</p>
+
+    <h3>How do I move my notes to another Mac?</h3>
+    <p>Export a backup on the old Mac, copy the file to the new Mac, then use
+    <strong>Import</strong> in the avatar menu. Import replaces all notes and
+    trash contents currently in the app, so export the new Mac’s data first if
+    you need to keep it.</p>
+
+    <h3>Can I export a single note?</h3>
+    <p>Yes. Use the export menu to save a note as Markdown, HTML, or PDF.</p>
+
+    <h3>How do I import Markdown files?</h3>
+    <p>Choose <strong>New</strong> and then <strong>Import MD files</strong> or
+    <strong>Import MD folder</strong>. Notequill imports the Markdown text and
+    local images it can find alongside the files.</p>
+
+    <h3>Where are images and attachments kept?</h3>
+    <p>They are stored as BLOBs in the same database as your notes, so a backup
+    is one portable file. Images added to the rich-text editor must be under
+    6&nbsp;MB; other attachments can be up to 50&nbsp;MB.</p>
+
+    <h3>Can I preview an attachment?</h3>
+    <p>Click an image or PDF attachment to open it in an in-app preview window.
+    Other file types open in the default app for that file type.</p>
+
+    <h3>How does search work?</h3>
+    <p>The search box can look at <strong>Title</strong>, <strong>Body
+    Text</strong>, or <strong>Full Text</strong>. Full Text searches titles and
+    note content and highlights matches in the editor.</p>
+
+    <h3>How do I restore a deleted note?</h3>
+    <p>Open <strong>Trash</strong> in the left sidebar, right-click the note,
+    and choose <strong>Restore</strong>. Emptying the trash permanently deletes
+    its notes and their attachments.</p>
+
+    <h3>Does Notequill sync between devices?</h3>
+    <p>There is no cloud sync and no server. To move a library, use
+    <strong>Export</strong> and <strong>Import</strong>.</p>
+
+    <h3>Does the app connect to the internet?</h3>
+    <p>Only for features you use. When you insert a link, Notequill may request
+    the page to read its title. If the page cannot be read, it may look up the
+    URL with a search engine. Opening a link also opens it in your browser.
+    Your notes and attachments are never uploaded. See the
+    <a href="privacy.html">privacy policy</a> for details.</p>
+
+    <h3>Why did my link keep the URL as its title?</h3>
+    <p>Some sites block requests from apps or do not provide a usable page
+    title. In that case Notequill keeps the address you pasted as the link
+    text; you can edit it in the editor.</p>
+
+    <h3>Which languages are available?</h3>
+    <p>English, Simplified Chinese, Traditional Chinese, Japanese, Korean,
+    Spanish, French, German, Italian, Portuguese, and Russian. Change the
+    language in <strong>Settings</strong> or leave it on
+    <strong>Follow system</strong>.</p>
+
+    <h3>How do I report a bug or request a feature?</h3>
+    <p>Email <a href="mailto:zmy12006@163.com">zmy12006@163.com</a> with your
+    macOS version, Mac model, the steps to reproduce the issue, and a
+    screenshot if possible.</p>
+
+    <footer class="site">
+      <p>
+        <a href="index.html">Home</a> ·
+        <a href="privacy.html">Privacy</a>
+      </p>
+      <p>© 2026 Mingyuan Zhang. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
