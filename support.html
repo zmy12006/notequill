@@ -33,6 +33,67 @@
       description of the issue.</p>
     </div>
 
+    <div class="note">
+      <p><strong>Import replaces everything.</strong> Before importing a
+      database, use <strong>Export</strong> to save the library you have now.
+      Import cannot be undone.</p>
+    </div>
+
+    <h2 id="backup">Back up, restore, and move your library</h2>
+    <p>
+      Notequill keeps your notes in one local database. Exporting that database
+      is the safest way to protect your work, keep a copy on another computer or
+      in cloud storage, and move your library to a new Mac.
+    </p>
+
+    <h3>Export a backup</h3>
+    <p>
+      Open the avatar menu in the top-left corner and choose
+      <strong>Export</strong>. Notequill creates a file named like
+      <code>note_taker_export_20261213_183000.db</code>. It contains all of your
+      notes (including notes in the trash), folders, images, and attachments.
+    </p>
+    <p>
+      Save the file somewhere outside the app: an external drive, another
+      computer, or your own cloud storage such as iCloud Drive, Dropbox,
+      Google Drive, or OneDrive. Notequill does not upload the backup itself;
+      your storage provider handles the copy. Keep at least one backup
+      off-device so a disk failure cannot take both copies.
+    </p>
+
+    <h3>Import a backup</h3>
+    <p>
+      Open the avatar menu and choose <strong>Import</strong>, then select a
+      <code>.db</code> backup. Import <strong>replaces all current notes,
+      folders, trash contents, and attachments</strong> with the contents of
+      that file. It does not merge the two libraries, and the replacement
+      cannot be undone.
+    </p>
+    <p>
+      App settings such as the interface language and autosave delay are stored
+      separately and are not part of the database backup.
+    </p>
+
+    <h3>Recommended restore workflow</h3>
+    <ol>
+      <li><strong>Export the current library first.</strong> This is your safety
+      copy in case you choose the wrong backup file.</li>
+      <li>Move that export to another drive or computer, or at least keep it
+      until you have checked the imported notes.</li>
+      <li>Choose <strong>Import</strong> and select the older database you want
+      to restore.</li>
+      <li>Open several notes and confirm that folders, images, and attachments
+      are present.</li>
+      <li>Keep the pre-import backup until you are satisfied. Only then delete
+      it if you no longer need it.</li>
+    </ol>
+
+    <p>
+      Export is a manual snapshot, not automatic sync. Make it a habit — for
+      example, export once a week or after an important writing session — and
+      keep more than one dated copy.
+    </p>
+
     <h2>Frequently asked questions</h2>
 
     <h3>Which Macs are supported?</h3>
@@ -49,17 +110,23 @@
     sandbox, in its Application Support folder. The app does not upload this
     database anywhere.</p>
 
-    <h3>How do I back up my notes?</h3>
-    <p>Open the avatar menu in the top-left corner and choose
-    <strong>Export</strong>. Notequill writes one backup file containing your
-    notes, folders, and attachments. Keep that file somewhere safe, such as an
-    external drive or your own backup service.</p>
+    <h3>Does Import merge two libraries?</h3>
+    <p>No. Import replaces all current notes, folders, trash contents, and
+    attachments with the selected backup. It does not combine them. If the
+    current library matters, choose <strong>Export</strong> before you import
+    anything.</p>
 
     <h3>How do I move my notes to another Mac?</h3>
-    <p>Export a backup on the old Mac, copy the file to the new Mac, then use
-    <strong>Import</strong> in the avatar menu. Import replaces all notes and
-    trash contents currently in the app, so export the new Mac’s data first if
-    you need to keep it.</p>
+    <p>On the old Mac, choose <strong>Export</strong> and copy the
+    <code>.db</code> file to the new Mac. On the new Mac, choose
+    <strong>Import</strong> and select that file. If the new Mac already has
+    notes you want to keep, export them first; Import will replace them. See
+    <a href="#backup">Back up, restore, and move your library</a> above.</p>
+
+    <h3>Is Export the same as sync?</h3>
+    <p>No. Export creates a manual snapshot at that moment. Notequill does not
+    sync in the background, so export regularly and keep at least one copy on
+    another computer or in cloud storage.</p>
 
     <h3>Can I export a single note?</h3>
     <p>Yes. Use the export menu to save a note as Markdown, HTML, or PDF.</p>
